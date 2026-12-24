@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <!-- AVADefenderOfTheCrown's icon: a red-and-gold quartered heater shield with two crossed lances behind it and a
+       gold crown above, on a royal-blue tile. The source of AppIcon.ico, AppIcon.png and AppIcon.icns: run
+       make-icons.sh after changing it. AppIcon-small.svg is the same picture with fewer, heavier shapes, for 24 px
+       and under. -->
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a5cc0"/>
+      <stop offset="1" stop-color="#16245a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe680"/>
+      <stop offset="1" stop-color="#d08e18"/>
+    </linearGradient>
+    <clipPath id="shield"><path d="M72 92 H184 V150 Q184 206 128 230 Q72 206 72 150 Z"/></clipPath>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#panel)"/>
+  <!-- the crossed lances -->
+  <g stroke-linecap="round">
+    <path d="M40 222 L214 48" stroke="#2a1a0c" stroke-width="14"/>
+    <path d="M40 222 L214 48" stroke="#c89a5a" stroke-width="8"/>
+    <path d="M216 222 L42 48" stroke="#2a1a0c" stroke-width="14"/>
+    <path d="M216 222 L42 48" stroke="#c89a5a" stroke-width="8"/>
+  </g>
+  <g fill="#e8eef8" stroke="#2a1a0c" stroke-width="4" stroke-linejoin="round">
+    <path d="M222 40 L204 50 L212 58 Z"/>
+    <path d="M34 40 L52 50 L44 58 Z"/>
+  </g>
+  <!-- the shield, quartered -->
+  <g clip-path="url(#shield)">
+    <rect x="60" y="80" width="140" height="160" fill="#c8202a"/>
+    <rect x="128" y="80" width="70" height="64" fill="url(#gold)"/>
+    <rect x="60" y="144" width="68" height="100" fill="url(#gold)"/>
+  </g>
+  <!-- a white cross over the quarters -->
+  <path d="M128 92 V230 M72 144 H184" stroke="#f4f0e4" stroke-width="12" clip-path="url(#shield)"/>
+  <path d="M72 92 H184 V150 Q184 206 128 230 Q72 206 72 150 Z" fill="none" stroke="#1a1008" stroke-width="7" stroke-linejoin="round"/>
+  <!-- the crown -->
+  <path d="M80 82 L74 36 L102 58 L128 26 L154 58 L182 36 L176 82 Z" fill="url(#gold)" stroke="#3a2006" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#c8202a" stroke="#3a2006" stroke-width="3">
+    <circle cx="128" cy="64" r="7"/>
+    <circle cx="100" cy="70" r="5"/>
+    <circle cx="156" cy="70" r="5"/>
+  </g>
+  <rect x="8.5" y="8.5" width="239" height="239" rx="51.5" fill="none" stroke="#8aa4f0" stroke-opacity="0.6" stroke-width="5"/>
+</svg>
